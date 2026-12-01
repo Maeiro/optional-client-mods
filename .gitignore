@@ -1,0 +1,11 @@
+/backups/
+/build/
+/dev/
+*.zip
+*.log
+*.db
+*.db-wal
+*.db-shm
+OptionalClientMods.properties
+OptionalClientMods-status.txt
+OptionalClientMods-analysis.txt

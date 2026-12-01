@@ -1,0 +1,4 @@
+name=Optional Client Mods (experimental)
+id=OptionalClientMods
+modversion=0.4.0
+description=Optional local UI loader. Client only. Requires ZombieBuddy and server opt-in.

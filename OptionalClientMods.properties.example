@@ -1,0 +1,7 @@
+# Automatically inspect the mods enabled in this player's main-menu selection.
+mode=active
+# Optional extra installed Mod IDs, separated by semicolons.
+mods=
+# Optional IDs to exclude, separated by semicolons.
+exclude=
+# To opt out completely: mode=manual with mods= empty.

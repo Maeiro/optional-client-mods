@@ -1,0 +1,1 @@
+Directory placeholder. The animator loads XML, not this text file.

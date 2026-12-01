@@ -1,0 +1,9 @@
+name=Optional Client Mods (experimental)
+id=OptionalClientMods
+modversion=0.4.0
+description=Optional local UI loader for 42.22.2. Requires server opt-in and local configuration.
+require=\ZombieBuddy
+javaJarFile=media/java/client/OptionalClientMods.jar
+javaPkgName=maeiro.optionalclientmods
+versionMin=42.22.2
+versionMax=42.22.2

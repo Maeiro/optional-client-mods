@@ -1,0 +1,5 @@
+name=Optional Client Mods - server permission
+id=OptionalClientModsPolicy_v1
+description=This server permits the experimental optional UI loader. Contains no gameplay code.
+versionMin=42.22.2
+versionMax=42.22.2
